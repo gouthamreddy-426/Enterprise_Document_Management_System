@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+edms.db
+uploads/
+.venv/
+env/
+test.py
+test_upload.py
+test_fastapi.py
